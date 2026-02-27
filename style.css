@@ -22,7 +22,7 @@ body{
 
 h1{
     font-size: 75px;
-    color: rgb(235, 68, 68);
+    color: rgb(235, 68, 132);
 }
 button{
     font-size: 18px;
@@ -32,11 +32,11 @@ button{
     border: none;
     outline: none;
     padding: 16px 45px;
-    text-shadow: 50px solid rgb(255, 0, 0);
+
 }
 
 button:hover{
-    color: rgb(250, 67, 61);
+    color: rgb(235, 68, 132);
     border: 1px solid rgba(255, 255, 255, 0.74);
     transition: all ease-in 0.5ms;
     font-weight: 900;
