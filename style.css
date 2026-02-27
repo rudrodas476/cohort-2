@@ -1,0 +1,49 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+html , body{
+    height: 100%;
+    width: 100%;
+    background-color: black;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
+body{
+    display: flex;
+    color: white;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    gap: 20px;
+
+}
+
+h1{
+    font-size: 75px;
+    color: rgb(235, 68, 68);
+}
+button{
+    font-size: 18px;
+    background-color: rgba(234, 236, 238, 0.973);
+    
+    border-radius: 18px;
+    border: none;
+    outline: none;
+    padding: 16px 45px;
+    text-shadow: 50px solid rgb(255, 0, 0);
+}
+
+button:hover{
+    color: rgb(250, 67, 61);
+    border: 1px solid rgba(255, 255, 255, 0.74);
+    transition: all ease-in 0.5ms;
+    font-weight: 900;
+
+    background: none;
+
+    cursor: pointer;
+    
+}
+
