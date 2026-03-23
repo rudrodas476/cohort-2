@@ -1,0 +1,56 @@
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+
+html, body {
+  height: 100%;
+  width: 100%;
+}
+
+main {
+  height: 100%;
+  width: 100%;
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  padding: 20px;
+  background-color: rgb(26, 25, 25);
+}
+main section {
+  display: flex;
+  height: 95%;
+  border-radius: 15px;
+  justify-content: center;
+  align-items: center;
+  flex-grow: 1;
+  filter: blur(25px);
+  background-size: cover;
+  background-position: center;
+  transition: all 0.7s cubic-bezier(0.19, 1, 0.22, 1);
+}
+main section:nth-child(1n):hover {
+  filter: blur(1px);
+  flex-grow: 2;
+}
+
+section:nth-child(1) {
+  background-image: url(/iron\ man.webp);
+}
+
+section:nth-child(2) {
+  background-image: url(/spider\ man.webp);
+}
+
+section:nth-child(3) {
+  background-image: url(/dr\ dom.webp);
+}
+
+section:nth-child(4) {
+  background-image: url(/deadpool.webp);
+}
+
+section:nth-child(5) {
+  background-image: url(/thor.webp);
+}/*# sourceMappingURL=style.css.map */
