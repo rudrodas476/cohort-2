@@ -31,7 +31,7 @@ main section {
   transition: all 0.7s cubic-bezier(0.19, 1, 0.22, 1);
 }
 main section:nth-child(1n):hover {
-  filter: blur(1px);
+  filter: blur(0);
   flex-grow: 2;
 }
 

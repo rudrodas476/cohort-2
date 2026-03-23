@@ -42,7 +42,7 @@ main{
 
 
      section:nth-child(1n):hover{
-         filter: blur(1px);
+         filter: blur(0);
        
        flex-grow: 2;
     }
